@@ -1,0 +1,11 @@
+{
+    "name": "Chat Assessment",
+    "short_name": "ChatAssessment",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "Flutter Chat Assessment Project",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}
